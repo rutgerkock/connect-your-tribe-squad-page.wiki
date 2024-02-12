@@ -15,6 +15,5 @@
 <img width="900" alt="Screenshot 2024-02-12 at 11 56 33" src="https://github.com/rutgerkock/connect-your-tribe-squad-page/assets/114153177/3e4e9c9e-8417-4aeb-8639-40019dcfd729">
 
 ## Schets 6
-![image](https://github.com/rutgerkock/connect-your-tribe-squad-page/assets/114153177/ae5acd11-fe05-4a53-8167-767605937be8)
-
+<img width="932" alt="Screenshot 2024-02-12 at 12 01 00" src="https://github.com/rutgerkock/connect-your-tribe-squad-page/assets/114153177/ed9525b8-654c-4200-a65f-b4be34fd05b6">
 
