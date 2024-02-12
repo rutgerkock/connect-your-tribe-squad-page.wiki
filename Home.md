@@ -21,3 +21,26 @@ We kunnen uit de WHOIS API verschillende data halen die ingevuld, zie:
       "custom": "{\r\n\"leeftijd\":50,\r\n\"werk\":\"fdnd @ hva\"\r\n}"
     }
 ```
+
+De data kunnen we sorteren in exact en ambigue:
+
+**Exact**
+> ID
+> Squad ID
+> Role
+
+**Ambigue:**
+> Name
+> Prefix
+> Surname
+> Github handle
+> Nickname
+> Website
+> Bio
+> Avatar
+> Email
+> Phone Number
+> Custom
+
+
+
