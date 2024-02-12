@@ -43,11 +43,11 @@ De data kunnen we sorteren in exact en ambigue:
 * ID
 * Squad ID
 * Role
+* Name
+* Surname
 
 **Ambigue:**
-* Name
 * Prefix
-* Surname
 * Github handle
 * Nickname
 * Website
