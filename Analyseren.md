@@ -46,4 +46,9 @@ De data kunnen we sorteren in exact en ambigue:
 Wat we moeten doen is de data uit de api halen en weergeven op een webpagina en dit op een of andere manier overzichtelijk weergeven. We kunnen dit sorteren, op ambigue/exacte kenmerken. Het idee is ook dat je bij mensen opmerkingen/reacties kan achterlaten. 
 
 
+# Teamcanvas
+We hebben in Miro een teamcanvas gemaakt met het project in grote lijnen.
+![image](https://github.com/rutgerkock/connect-your-tribe-squad-page/assets/114153177/5e49d8e6-86bd-4085-9d52-e9ffbbbbed4d)
+
+
 
