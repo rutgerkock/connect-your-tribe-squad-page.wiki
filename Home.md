@@ -25,24 +25,22 @@ We kunnen uit de WHOIS API verschillende data halen die ingevuld, zie:
 De data kunnen we sorteren in exact en ambigue:
 
 **Exact**
-> ID
-> Squad ID
-> Role
+* ID
+* Squad ID
+* Role
 
 **Ambigue:**
-> Name
-> Prefix
-> Surname
-> Github handle
-> Nickname
-> Website
-> Bio
-> Avatar
-> Email
->
-***
- Phone Number
-> Custom
+* Name
+* Prefix
+* Surname
+* Github handle
+* Nickname
+* Website
+* Bio
+* Avatar
+* Email
+* Phone Number
+* Custom
 
 
 
