@@ -1,16 +1,16 @@
 # Schetsen in Figma
 ## Schets 1
-<img width="800" alt="Screenshot 2024-02-12 at 11 53 46" src="https://github.com/rutgerkock/connect-your-tribe-squad-page/assets/114153177/f1130f66-6653-4433-98f1-59a049c4f21d">
+<img width="900" alt="Screenshot 2024-02-12 at 11 53 46" src="https://github.com/rutgerkock/connect-your-tribe-squad-page/assets/114153177/f1130f66-6653-4433-98f1-59a049c4f21d">
 
 ## Schets 2
-<img width="904" alt="Screenshot 2024-02-12 at 11 38 06" src="https://github.com/rutgerkock/connect-your-tribe-squad-page/assets/114153177/f6cfdf86-1976-4452-9ee6-1f15ca1ee391">
+<img width="900" alt="Screenshot 2024-02-12 at 11 38 06" src="https://github.com/rutgerkock/connect-your-tribe-squad-page/assets/114153177/f6cfdf86-1976-4452-9ee6-1f15ca1ee391">
 
 ## Schets 3
-<img width="786" alt="Screenshot 2024-02-12 at 11 46 30" src="https://github.com/rutgerkock/connect-your-tribe-squad-page/assets/114153177/562d5307-6708-4a95-a12c-ad0841f7db8c">
+<img width="900" alt="Screenshot 2024-02-12 at 11 46 30" src="https://github.com/rutgerkock/connect-your-tribe-squad-page/assets/114153177/562d5307-6708-4a95-a12c-ad0841f7db8c">
 
 ## Schets 4
-<img width="859" alt="Screenshot 2024-02-12 at 11 49 49" src="https://github.com/rutgerkock/connect-your-tribe-squad-page/assets/114153177/628b8768-c8b8-4485-87c1-55b8f773bb89">
+<img width="900" alt="Screenshot 2024-02-12 at 11 49 49" src="https://github.com/rutgerkock/connect-your-tribe-squad-page/assets/114153177/628b8768-c8b8-4485-87c1-55b8f773bb89">
 
 ## Schets 5
-<img width="764" alt="Screenshot 2024-02-12 at 11 56 33" src="https://github.com/rutgerkock/connect-your-tribe-squad-page/assets/114153177/3e4e9c9e-8417-4aeb-8639-40019dcfd729">
+<img width="900" alt="Screenshot 2024-02-12 at 11 56 33" src="https://github.com/rutgerkock/connect-your-tribe-squad-page/assets/114153177/3e4e9c9e-8417-4aeb-8639-40019dcfd729">
 
