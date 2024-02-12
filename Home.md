@@ -42,5 +42,8 @@ De data kunnen we sorteren in exact en ambigue:
 * Phone Number
 * Custom
 
+# Wat te toen
+Wat we moeten doen is de data uit de api halen en weergeven op een webpagina en dit op een of andere manier overzichtelijk weergeven. We kunnen dit sorteren, op ambigue/exacte kenmerken. Het idee is ook dat je bij mensen opmerkingen/reacties kan achterlaten. 
+
 
 
