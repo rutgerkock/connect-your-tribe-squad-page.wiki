@@ -36,10 +36,12 @@ De data kunnen we sorteren in exact en ambigue:
 > Github handle
 > Nickname
 > Website
->> Bio
+> Bio
 > Avatar
 > Email
-> Phone Number
+>
+***
+ Phone Number
 > Custom
 
 
