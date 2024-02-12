@@ -1,3 +1,18 @@
+# Planning week 1
+## 12 Februari
+* ProjectBoard
+* API analyseren
+* Schetsen maken
+* Taken verdelen
+
+## 14 Februari
+* 4 designs gekozen
+
+## 16 Februari
+* Code review
+* Design review
+
+
 # WHOIS API
 We kunnen uit de WHOIS API verschillende data halen die ingevuld, zie:
 ```{
