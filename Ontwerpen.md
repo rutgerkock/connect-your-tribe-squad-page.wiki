@@ -17,3 +17,20 @@
 ## Schets 6
 <img width="932" alt="Screenshot 2024-02-12 at 12 01 00" src="https://github.com/rutgerkock/connect-your-tribe-squad-page/assets/114153177/ed9525b8-654c-4200-a65f-b4be34fd05b6">
 
+
+# Ontwerp overleg 16feb
+
+##Squad page:
+1. **3 knoppen voor de squads D, E en F**
+
+2. **Vervolgens squad page met name + avatar (mits aanwezig, anders naam groter)**
+
+3. **Filteropties/sorteeropties (Naam, alfabtet (voornaam/achternaam)**
+
+4. **Zoekoptie? (Als we het echt spannend willen maken)**
+
+5. **Op de squadpage met personen, op persoon klikken -> popup met volledige data**
+
+## Ontwerp
+
+
