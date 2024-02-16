@@ -20,7 +20,7 @@
 
 # Ontwerp overleg 16feb
 
-##Squad page:
+## Squad page:
 1. **3 knoppen voor de squads D, E en F**
 
 2. **Vervolgens squad page met name + avatar (mits aanwezig, anders naam groter)**
@@ -32,5 +32,6 @@
 5. **Op de squadpage met personen, op persoon klikken -> popup met volledige data**
 
 ## Ontwerp
-
+Ik heb samen met Ellenoor en Tristan goed nagedacht over het ontwerp en hoe dit eruit moet gaan zien, met de functionaltieit hierboven beschreven, op telefoon en desktop.
+![image](https://github.com/rutgerkock/connect-your-tribe-squad-page/assets/114153177/551e68a8-0ad9-4a5b-9a4e-5d05aafb1833)
 
