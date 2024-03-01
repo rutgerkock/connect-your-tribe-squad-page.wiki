@@ -24,7 +24,7 @@ Ook bleek dat de zoekfuntie moeilijk te gebruiken was omdat op veel telefoons we
       return person.name.toLowerCase().includes(searchData) || person.surname.toLowerCase().includes(searchData);
     });
 ```
-
+# Lighthouse
 En tenslotte de lighthouse test, waar we nog enkele dingen moeten veranderen.
 
 ![image](https://github.com/rutgerkock/connect-your-tribe-squad-page/assets/114153177/d174653f-50db-4e43-818c-a1a248776077)
