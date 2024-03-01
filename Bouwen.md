@@ -42,3 +42,22 @@ app.get('/search', function (request, response) {
 ```
 
 # ejs-html
+Nadat we de correcte data aan de correcte pagina hadden gelinkt was het tijd om die data overzichtelijk weer te geven. Dit hebben we gedaan met verschillende ejs bestanden. We gebruiken in bijna elk bestand loopjes om de data weer te geven. Een voorbeeld hiervan is ons search.ejs bestand. Wat hier gebeurt is dat er boven aan de pagina een uitgelegd wordt waar ernaar gezocht wordt. Vervolgens wordt voor elk persoon dat voldeed aan de zoekopdracht een item wordt aangemakat in een lijst met de bij behorende naam.
+
+```
+<main>
+  <p> <%= "Zoekresulaten voor \'" + search + "\':" %> </p>
+  <ul class="card-list">
+
+    <% persons.forEach(person=> { %>
+      <li class="card-item">
+        <a href="/person/<%= person.id %>">
+          <h2>
+            <%= person.name + " " + person.prefix + " " + person.surname %>
+          </h2>
+        </a>
+      </li>
+      <% }) %>
+  </ul>
+  </main>
+```
