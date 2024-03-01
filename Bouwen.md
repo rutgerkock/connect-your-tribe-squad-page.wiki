@@ -1,3 +1,6 @@
+# Project Board
+We hebben deels dingen samen gedaan en deels de taken verdeeld. Om het overzicht te bewaren hebben we gebruik gemaakt van een [project board](https://github.com/users/rutgerkock/projects/3).
+
 # Server.js
 We hebben in het server bestand verschillende routes aangemaakt voor de broswer om te volgen. Met de methodes zoals get en post.
 
