@@ -1,6 +1,8 @@
 # Server.js
 We hebben in het server bestand verschillende routes aangemaakt voor de broswer om te volgen. Met de methodes zoals get en post.
+
 ``` app.get('/search', function (request, response) { ```
+
 ``` app.get('/squad/:id', async function (request, response) { ```
 
 Dit zijn voorbeelden van functies die we hebben gemaakt om bepaalde data te laten zien.
