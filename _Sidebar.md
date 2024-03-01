@@ -4,4 +4,4 @@
 # [Bouwen](https://github.com/rutgerkock/connect-your-tribe-squad-page/wiki/Bouwen)
 # [Testen](https://github.com/rutgerkock/connect-your-tribe-squad-page/wiki/Testen)
 # [Integreren](https://github.com/rutgerkock/connect-your-tribe-squad-page/wiki/Integreren)
-# [Reflecteren](https://github.com/rutgerkock/connect-your-tribe-squad-page/wiki/Reflecteren)
+# [Reflectie](https://github.com/rutgerkock/connect-your-tribe-squad-page/wiki/Reflectie)
