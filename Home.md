@@ -1,1 +1,1 @@
-Welcome to the connect-your-tribe-squad-page wiki!
+[Squadpage](https://combative-calf-beret.cyclic.app/)
